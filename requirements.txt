@@ -1,0 +1,5 @@
+spotipy
+google-cloud-storage
+google-cloud-bigquery
+gcloud
+jupyter
